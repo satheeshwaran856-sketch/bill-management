@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Bill</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Create Bill</h2>
+
+<form method="POST">
+    Bill Number: <input type="text" name="bill_number" required><br>
+    Student Name: <input type="text" name="student_name" required><br>
+    Department: <input type="text" name="department" required><br>
+    Amount: <input type="number" name="amount" required><br>
+    Payment Date: <input type="date" name="payment_date" required><br>
+    Status:
+    <select name="status">
+        <option>Paid</option>
+        <option>Unpaid</option>
+    </select><br>
+
+    <button type="submit">Generate Bill</button>
+</form>
+
+</body>
+</html>

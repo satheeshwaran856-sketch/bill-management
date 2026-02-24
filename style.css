@@ -1,0 +1,54 @@
+/* Full Page Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+
+    /* Professional Gradient Background */
+    background: linear-gradient(135deg, #d1d5df, #d1d8e4);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Main Heading */
+h1 {
+    color: rgb(36, 28, 151);
+    margin-top: 30px;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* Menu Links */
+.menu {
+    margin: 30px 0;
+}
+
+.menu a {
+    margin: 10px;
+    padding: 12px 25px;
+    background: white;
+    color: #2b4a88;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.menu a:hover {
+    background: #ffd700;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* Bill Box Card Style */
+.bill-box {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    text-align: left;
+}
